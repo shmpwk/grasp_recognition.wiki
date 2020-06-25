@@ -1,3 +1,4 @@
+## カメラの使い方の流れ
 
 カメラから情報を取り込むために立ち上げとく
 ```
@@ -17,8 +18,6 @@ $ rosrun image_view image_view image:=/camera/rgb/image_raw
 $ rosrun image_view image_view image:=/camera/depth/image_raw
 ```
 
-
-## カメラの使い方の流れ
 rvizをたちあげる
 ```
 $
@@ -54,3 +53,6 @@ RGB画像とDepth画像の座標系を揃える
 ## 参考
 - カメラから点群処理をどう扱うかがよくわかる
 [Kinect等の色距離センサを用いた点群処理と3D物体認識](https://staff.aist.go.jp/kanezaki.asako/pdf/SSII2016_AsakoKanezaki_tutorial.pdf)
+
+- Depthのregistrationがよくわかった
+[ROSのカメラ画像処理に関するメモ](https://qiita.com/ledmonster/items/0278fbdfe90755b94d32)
