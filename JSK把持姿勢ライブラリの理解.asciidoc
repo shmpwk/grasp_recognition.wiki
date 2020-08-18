@@ -1,0 +1,21 @@
+# [HandleEstimator](https://jsk-docs.readthedocs.io/projects/jsk_recognition/en/latest/jsk_pcl_ros/nodes/handle_estimator.html)
+
+[code](https://github.com/jsk-ros-pkg/jsk_recognition/blob/9dc1a95a11bfb3eb0b3c68e27ad6e18f6e3b415a/jsk_pcl_ros/src/handle_estimator_nodelet.cpp)
+
+中心となる関数を調べる
+
+### HandleEstimator::estimate
+hand幅よりbox幅が小さいか検証
+
+### HandleEstimator::handleSmallEnoughStandOnPlane
+長軸回りに垂直になるように把持姿勢をとる
+
+### HandleEstimator::handleSmallEnoughLieOnPlane
+長軸回りに沿うように把持姿勢をとる(いや、よくわかっていない)
+
+### HandleEstimator::selectedIndexCallback
+把持姿勢が良いものを一つ提示する
+
+
+# [HintedHandleEstimator](https://jsk-docs.readthedocs.io/projects/jsk_recognition/en/latest/jsk_pcl_ros/nodes/hinted_handle_estimator.html)
+[code](https://github.com/jsk-ros-pkg/jsk_recognition/blob/9dc1a95a11bfb3eb0b3c68e27ad6e18f6e3b415a/jsk_pcl_ros/src/hinted_handle_estimator_nodelet.cpp)
